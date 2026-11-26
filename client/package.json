@@ -1,6 +1,8 @@
 {
   "name": "client",
   "private": true,
+  "license": "UNLICENSED",
+  "author": "Miloš Milinkov <milos300399@gmail.com>",
   "version": "0.0.0",
   "type": "module",
   "scripts": {

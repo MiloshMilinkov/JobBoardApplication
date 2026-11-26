@@ -80,3 +80,16 @@ Thumbs.db
 ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
+
+# Secrets and build output (repo hardening)
+.env*
+!.env.example
+.dev.vars
+*.pem
+*.key
+*.p12
+credentials*.json
+service-account*.json
+.wrangler/
+__pycache__/
+.venv/

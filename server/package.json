@@ -1,5 +1,6 @@
 {
   "name": "server",
+  "private": true,
   "version": "1.0.0",
   "main": "index.js",
   "type": "module",
@@ -9,8 +10,8 @@
     "dev": "node app.js"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Miloš Milinkov <milos300399@gmail.com>",
+  "license": "UNLICENSED",
   "description": "",
   "dependencies": {
     "express": "^4.19.2",
