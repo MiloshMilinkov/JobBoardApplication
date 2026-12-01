@@ -18,5 +18,8 @@
     "sequelize": "^6.37.3",
     "server": "file:",
     "sqlite3": "^6.0.1"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
   }
 }
