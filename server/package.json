@@ -17,6 +17,6 @@
     "express": "^4.19.2",
     "sequelize": "^6.37.3",
     "server": "file:",
-    "sqlite3": "^5.1.7"
+    "sqlite3": "^6.0.1"
   }
 }
