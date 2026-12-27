@@ -18,20 +18,18 @@ An Express API for creating job listings, browsing them by page and looking up a
 ```json
 {
   "title": "Frontend Developer",
-  "companyName": "Example Studio",
+  "companyName": "Demo Studio",
   "payRange": "40–55 per hour",
   "workLocation": "Remote",
-  "description": "Build accessible interfaces in Vue."
+  "description": "Build Vue forms."
 }
 ```
 
 ### Find it again
 
-```http
-GET /posts?filterByTittle=Frontend%20Developer&filterByLocation=Remote
-```
+`GET` `/posts?filterByTittle=Frontend%20Developer&filterByLocation=Remote`
 
-The [search helper](server/Helpers/searchHelper.js) expects `filterByTittle` with two consecutive letters **t**. When that parameter is present, a listing matches either the exact title or the exact location. A location alone leaves the list unfiltered.
+The [search helper](server/Helpers/searchHelper.js) expects `filterByTittle` with a double **t**. When that parameter is present, a listing matches either the exact title or the exact location. A location alone leaves the list unfiltered.
 
 ## Project status
 
